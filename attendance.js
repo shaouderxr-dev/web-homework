@@ -1,4 +1,4 @@
-// Implemented by: CHOUDER ACHREF ABDELDJALIL
+// Implemented by: CHOUDER ACHREF ABDELDJALIL (worked alone, could not find partners)
 // TD3 - Exercise 7: save the attendance with AJAX, without reloading the page
 $(document).ready(function () {
 

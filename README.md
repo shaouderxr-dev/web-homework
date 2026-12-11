@@ -19,11 +19,7 @@ their place, and a failed save is reported while the ticks are still on screen.
 
 Test accounts (password `test1234`): `prof1`, `student1`, `admin1`.
 
-## Group members
-| Student | Part |
-|---|---|
-| CHOUDER ACHREF ABDELDJALIL | Login form and style |
-| CHOUDER ACHREF ABDELDJALIL | Authentication, role pages, logout |
-| CHOUDER ACHREF ABDELDJALIL | Professor page access control |
-| CHOUDER ACHREF ABDELDJALIL | AJAX with jQuery |
-| CHOUDER ACHREF ABDELDJALIL | Database and save script |
+## Author
+CHOUDER ACHREF ABDELDJALIL
+
+Note: I worked on this homework alone because I could not find partners.

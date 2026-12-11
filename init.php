@@ -1,5 +1,5 @@
 <?php
-// Implemented by: CHOUDER ACHREF ABDELDJALIL
+// Implemented by: CHOUDER ACHREF ABDELDJALIL (worked alone, could not find partners)
 // Creates the database, the tables and some test data. Safe to run several times.
 mysqli_report(MYSQLI_REPORT_OFF);
 $conn = new mysqli("localhost", "root", "");

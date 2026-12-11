@@ -1,5 +1,5 @@
 <?php
-// Implemented by: CHOUDER ACHREF ABDELDJALIL
+// Implemented by: CHOUDER ACHREF ABDELDJALIL (worked alone, could not find partners)
 // TD4 - Exercise 5: only authenticated professors can access this page
 session_start();
 

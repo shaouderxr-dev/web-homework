@@ -1,5 +1,5 @@
 <?php
-// Implemented by: CHOUDER ACHREF ABDELDJALIL
+// Implemented by: CHOUDER ACHREF ABDELDJALIL (worked alone, could not find partners)
 // TD4 - Exercise 4: login form
 ?>
 <!DOCTYPE html>

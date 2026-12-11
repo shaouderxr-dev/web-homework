@@ -1,5 +1,5 @@
 <?php
-// Implemented by: CHOUDER ACHREF ABDELDJALIL
+// Implemented by: CHOUDER ACHREF ABDELDJALIL (worked alone, could not find partners)
 // TD3 - Exercise 7: server side of the AJAX request
 session_start();
 header("Content-Type: application/json");
